@@ -154,3 +154,4 @@
 - Workflow is prepared but not executed here because this workspace is not connected to a GitHub repository or hosted runner.
 - Official action guidance reviewed: `actions/setup-java` configures Java and optional Gradle caching; `gradle/actions/setup-gradle` is the current successor to the deprecated Gradle build action.
 - Local readiness recheck on 2026-12-05: typecheck, lint, 17 tests, and production build passed. Generated Gradle caches are ignored and excluded from lint; the hosted workflow remains the next Android build step.
+- Cloud handoff on 2026-12-05: initialized Git, committed `cc683a0`, connected `origin` to `https://github.com/t3kama07/ArrowGame.git`, and pushed branch `main`. Hosted workflow execution/artifact status remains to be confirmed in GitHub Actions.
