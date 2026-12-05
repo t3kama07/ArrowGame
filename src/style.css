@@ -8,15 +8,17 @@
 
 * { box-sizing: border-box; }
 
-html, body, #app, #game {
+html, body, #app {
   width: 100%;
   min-width: 320px;
   min-height: 100%;
   margin: 0;
 }
 
-body { min-height: 100vh; overflow: hidden; }
+body { min-height: 100vh; overflow: hidden; background: #e9e1d5; }
 
-#app { min-height: 100svh; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+#app { display: flex; justify-content: center; min-height: 100svh; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+
+#game { width: min(100%, 480px); min-height: 100svh; background: #f7f1e7; border-right: 1px solid #d6cec1; border-left: 1px solid #d6cec1; }
 
 canvas { display: block; }
