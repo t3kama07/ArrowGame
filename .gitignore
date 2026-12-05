@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.vite/
+*.log
+.npm-cache/
+.npm-tmp/
+.npmrc
+.gradle-cache*/
